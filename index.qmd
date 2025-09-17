@@ -1,0 +1,28 @@
+---
+title: "Huikang Qian"
+image: 007.jpg
+about:
+  id: hero-heading
+  template: trestles
+  image-shape: rectangle
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/huikang-qian-232ba4208/
+      
+    - icon: CV
+      text: CV
+      href: https://case.edu/engineering/labs/acharya/sites/default/files/2024-06/HUIKANG%20QIAN_%20Resume1.pdf
+
+---
+
+::: {#hero-heading}
+
+I am a PhD student at CWRU. 
+
+My work is about biomedical engineering. My thesis is about using gene-modification to treat immune related disease.
+
+
+
+:::
+

@@ -1,0 +1,50 @@
+---
+title: "Projects"
+subtitle: "My current projects are more focusing on immune therapy."
+---
+
+## Project I
+
+Develop a bacteria-based therapy for Inflammatory Bowel Disease.
+
+
+## Project II
+
+Determine the effect of engineered neutrophil on cancer cells
+
+## Project III
+Karathanasis Lab, Case Western Reserve University, Cleveland, OH May 2022 – Dec 2023
+Graduate Researcher
+Objective: Find a new lipid nanoparticle formulation that can optimize the delivery of immune-stimulating agents to the
+tumorassociated immune cells while maximizing the transfection efficiency.
+Specific aim 1: Determine the effect of nanoparticles’ size on their distribution and diffusion in solid tumors.
+Specific aim 2: Determine the effect of the ratio between mPEG-DMG and DSPE-PEG on the transfection efficiency of lipid
+nanoparticles.
+□ Designed siRNA-loaded ionizable cationic lipid nanoparticle formulations & synthesis nanoparticles (50-110 nm).
+□ Characterize LNP with dynamic light scattering, zeta potential measuring, & RNA loading efficiency.
+□ Designed a model that calculates precise diameters of cationic LNP from their compositions.
+□ Performed and designed in vitro and in vivo studies to evaluate the effect of size on the uptake of LNPs by macrophages.
+□ Performed LNPs injection both intratumorally and intravenously. Performed histology, ex vivo fluorescent imaging, and flow
+cytometry.
+
+## Project IV
+Karathanasis Lab, Case Western Reserve University, Cleveland, OH Oct 2020 - May 2022
+Undergraduate Researcher
+Topic: Determine if targeted nanoparticles distinguish metastatic cancer from inflammation.
+□ Designed targeted and non-targeted liposome formulations and characterized synthesized liposomes.
+□ Performed in vivo study to evaluate the deposition of liposomes. Using fluorescence imaging to determine the distribution and
+metabolism of liposomes (intravenous injection) in mice.
+□ Utilized bioluminescence imaging to monitor injected D2A1 cancer cells. Performed flow cytometry to quantify the immune cell
+population in important organs and blood at different time points.
+□ Published a paper.
+
+# Publication
+
+Crystallinity of covalent organic frameworks controls immune responses
+
+
+Development of Itaconate Polymers Microparticles for Intracellular Regulation of Pro‐Inflammatory Macrophage Activation
+
+
+Can targeted nanoparticles distinguish cancer metastasis from inflammation?
+# CV
